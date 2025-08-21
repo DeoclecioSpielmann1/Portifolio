@@ -1,10 +1,14 @@
-/* ===== GERAL ===== */
 body {
     font-family: Arial, Helvetica, sans-serif;
     color: white;
     background-color: #f84b20;
     margin: 0;
     padding: 0;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+        url("img/WEB.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
 }
 
 .container {
@@ -13,7 +17,6 @@ body {
     padding: 0 20px;
 }
 
-/* ===== MENU ===== */
 nav ul {
     display: flex;
     justify-content: center;
@@ -21,7 +24,7 @@ nav ul {
     list-style: none;
     padding: 20px 0;
     margin: 0;
-    background: #222;
+    background: #802c2c;
     border-radius: 8px;
 }
 
@@ -37,7 +40,6 @@ nav a:hover {
     color: #6ef852;
 }
 
-/* ===== HEADER ===== */
 header {
     text-align: center;
     margin: 40px 0;
@@ -47,7 +49,7 @@ header img {
     width: 150px;
     height: 150px;
     border-radius: 50%;
-    border: 5px solid rgb(38, 39, 38);
+    border: 5px solid #802c2c;
     margin-top: 20px;
 }
 
@@ -60,10 +62,10 @@ header h1 {
 header h2 {
     font-size: 1.3rem;
     font-weight: 400;
-    color: #222;
+    color: #802c2c;
+    border: #802c2c 2px solid;
 }
 
-/* ===== MAIN ===== */
 main {
     text-align: center;
     padding: 20px;
@@ -88,11 +90,10 @@ main ul {
     padding: 0;
 }
 
-/* ===== FOOTER ===== */
 footer {
     text-align: center;
     padding: 20px;
-    background: #222;
+    background: #802c2c;
     margin-top: 40px;
 }
 
@@ -104,7 +105,7 @@ footer .social a {
 }
 
 footer .social a:hover {
-    color: #ffd700;
+    color: #48ff00;
 }
 
 footer p {
@@ -113,7 +114,6 @@ footer p {
     color: #ccc;
 }
 
-/* ===== RESPONSIVIDADE ===== */
 @media (max-width: 768px) {
     nav ul {
         flex-direction: column;
